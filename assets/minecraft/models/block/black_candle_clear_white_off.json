@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:block/black_candle_base",
+  "parent": "minecraft:block/black_candle_base_off",
   "textures": {
     "shell": "minecraft:block/black_candle_clear_white_shell_off",
 	"light": "minecraft:block/black_candle_white_light_off"

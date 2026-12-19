@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:block/purple_candle_base",
+  "parent": "minecraft:block/purple_candle_base_off",
   "textures": {
     "texture": "minecraft:block/purple_candle_off"
   }
