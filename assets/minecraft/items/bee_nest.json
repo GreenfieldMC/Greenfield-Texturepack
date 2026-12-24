@@ -1,0 +1,48 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "block_state_property": "honey_level",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/bee_nest_level5"
+        },
+        "when": "5"
+      },
+	  {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/bee_nest_level4"
+        },
+        "when": "4"
+      },
+	  {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/bee_nest_level3"
+        },
+        "when": "3"
+      },
+	  {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/bee_nest_level2"
+        },
+        "when": "2"
+      },
+	  {
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/bee_nest_level1"
+        },
+        "when": "1"
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/bee_nest_empty"
+    },
+    "property": "minecraft:block_state"
+  }
+}
