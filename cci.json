@@ -1,4 +1,20 @@
 {
+  "searchAliases": {
+    "appliance": ["oven", "stove", "range", "microwave"]
+  },
+  "searchMappings": [
+    {
+      "searchKeys": [ "oven", "stove", "range", "microwave" ],
+	  "entries": [
+        { "itemName": "minecraft:furnace" },
+		{ "itemName": "minecraft:blast_furnace" },
+		{ "itemName": "minecraft:smoker" },
+		{ "itemName": "minecraft:observer" },
+		{ "itemName": "minecraft:detector_rail" },
+		{ "itemName": "minecraft:dropper", "blockState": { "facing": "up" } }
+	  ]
+	}
+  ],
   "itemGroups": [
     {
       "displayName": "Gradients",
