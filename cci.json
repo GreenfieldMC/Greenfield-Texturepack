@@ -13,6 +13,24 @@
 		{ "itemName": "minecraft:detector_rail" },
 		{ "itemName": "minecraft:dropper", "blockState": { "facing": "up" } }
 	  ]
+	},
+	{
+      "searchKeys": [ "trash", "garbage", "bin" ],
+	  "entries": [
+        { "itemName": "minecraft:dead_horn_coral" },
+		{ "itemName": "minecraft:dead_brain_coral" },
+		{ "itemName": "minecraft:dried_ghast", "blockstate": { "hydration": "0" } },
+		{ "itemName": "minecraft:dried_ghast", "blockstate": { "hydration": "1" } },
+		{ "itemName": "minecraft:dried_ghast", "blockstate": { "hydration": "2" } },
+		{ "itemName": "minecraft:dried_ghast", "blockstate": { "hydration": "3" } },
+		{ "itemName": "minecraft:basalt" },
+		{ "itemName": "minecraft:cauldron" },
+		{ "itemName": "minecraft:composter" },
+		{ "itemName": "minecraft:nether_wart", "blockstate": { "age": "0" } },
+		{ "itemName": "minecraft:nether_wart", "blockstate": { "age": "1" } },
+		{ "itemName": "minecraft:nether_wart", "blockstate": { "age": "2" } },
+		{ "itemName": "minecraft:nether_wart", "blockstate": { "age": "3" } }
+	  ]
 	}
   ],
   "itemGroups": [
