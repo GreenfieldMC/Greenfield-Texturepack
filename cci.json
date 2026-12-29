@@ -1,6 +1,7 @@
 {
   "searchAliases": {
-    "appliance": ["oven", "stove", "range", "microwave"]
+    "appliance": ["oven", "stove", "range", "microwave"],
+	"storage": ["box", "crate", "barrel"]
   },
   "searchMappings": [
     {
@@ -31,7 +32,83 @@
 		{ "itemName": "minecraft:nether_wart", "blockState": { "age": "2" } },
 		{ "itemName": "minecraft:nether_wart", "blockState": { "age": "3" } }
 	  ]
-	}
+	},
+	{
+      "searchKeys": [ "storage", "shelf" ],
+	  "entries": [
+	    { "itemName": "minecraft:reinforced_deepslate" },
+		{ "itemName": "minecraft:suspicious_gravel", "blockState": { "dusted": "0" } },
+		{ "itemName": "minecraft:chiseled_tuff" },
+		{ "itemName": "minecraft:suspicious_gravel", "blockState": { "dusted": "1" } },
+		{ "itemName": "minecraft:chiseled_tuff_bricks" },
+		{ "itemName": "minecraft:suspicious_gravel", "blockState": { "dusted": "2" } },
+		{ "itemName": "minecraft:bee_nest", "blockState": { "honey_level": "0" } },
+		{ "itemName": "minecraft:suspicious_gravel", "blockState": { "dusted": "3" } },
+		{ "itemName": "minecraft:bee_nest", "blockState": { "honey_level": "1" } },
+		{ "itemName": "minecraft:bee_nest", "blockState": { "honey_level": "2" } },
+		{ "itemName": "minecraft:bee_nest", "blockState": { "honey_level": "3" } },
+		{ "itemName": "minecraft:bee_nest", "blockState": { "honey_level": "4" } },
+		{ "itemName": "minecraft:bee_nest", "blockState": { "honey_level": "5" } },
+        { "itemName": "minecraft:bookshelf" },
+		{ "itemName": "minecraft:dead_brain_coral" },
+		{ "itemName": "minecraft:dried_ghast", "blockState": { "hydration": "0" } },
+		{ "itemName": "minecraft:dried_ghast", "blockState": { "hydration": "1" } },
+		{ "itemName": "minecraft:dried_ghast", "blockState": { "hydration": "2" } },
+		{ "itemName": "minecraft:dried_ghast", "blockState": { "hydration": "3" } },
+		{ "itemName": "minecraft:basalt" },
+		{ "itemName": "minecraft:cauldron" },
+		{ "itemName": "minecraft:composter" },
+		{ "itemName": "minecraft:nether_wart", "blockState": { "age": "0" } },
+		{ "itemName": "minecraft:nether_wart", "blockState": { "age": "1" } },
+		{ "itemName": "minecraft:nether_wart", "blockState": { "age": "2" } },
+		{ "itemName": "minecraft:nether_wart", "blockState": { "age": "3" } },
+		{ "itemName": "minecraft:smithing_table" },
+		{ "itemName": "minecraft:shulker_box" },
+		{ "itemName": "minecraft:black_shulker_box" },
+		{ "itemName": "minecraft:dropper" },
+		{ "itemName": "minecraft:magenta_shulker_box" },
+		{ "itemName": "minecraft:orange_shulker_box" },
+		{ "itemName": "minecraft:white_shulker_box" },
+		{ "itemName": "minecraft:lime_shulker_box" },
+		{ "itemName": "minecraft:yellow_shulker_box" },
+		{ "itemName": "minecraft:light_blue_shulker_box" },
+		{ "itemName": "minecraft:red_shulker_box" },
+		{ "itemName": "minecraft:brown_shulker_box" },
+		{ "itemName": "minecraft:green_shulker_box" },
+		{ "itemName": "minecraft:blue_shulker_box" },
+		{ "itemName": "minecraft:purple_shulker_box" },
+		{ "itemName": "minecraft:cyan_shulker_box" },
+		{ "itemName": "minecraft:light_gray_shulker_box" },
+		{ "itemName": "minecraft:gray_shulker_box" },
+		{ "itemName": "minecraft:pink_shulker_box" },
+		{ "itemName": "minecraft:chest" },
+		{ "itemName": "minecraft:ender_chest" }
+	  ]
+	},
+	{
+      "searchKeys": [ "box", "crate" ],
+	  "entries": [
+        { "itemName": "minecraft:chiseled_stone_bricks" },
+		{ "itemName": "minecraft:crafting_table" },
+		{ "itemName": "minecraft:suspicious_sand", "blockState": { "dusted": "0" } },
+		{ "itemName": "minecraft:suspicious_sand", "blockState": { "dusted": "1" } },
+		{ "itemName": "minecraft:suspicious_sand", "blockState": { "dusted": "2" } },
+		{ "itemName": "minecraft:suspicious_sand", "blockState": { "dusted": "3" } },
+		{ "itemName": "minecraft:fletching_table" },
+		{ "itemName": "minecraft:beehive" },
+		{ "itemName": "minecraft:nether_wart", "blockState": { "age": "0" } },
+		{ "itemName": "minecraft:nether_wart", "blockState": { "age": "1" } },
+		{ "itemName": "minecraft:nether_wart", "blockState": { "age": "2" } },
+		{ "itemName": "minecraft:nether_wart", "blockState": { "age": "3" } }
+	  ]
+	},
+	{
+      "searchKeys": [ "barrel" ],
+	  "entries": [
+        { "itemName": "minecraft:barrel" },
+		{ "itemName": "minecraft:respawn_anchor" }
+	  ]
+	},
   ],
   "itemGroups": [
     {
