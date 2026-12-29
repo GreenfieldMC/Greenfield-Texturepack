@@ -1,7 +1,9 @@
 {
   "searchAliases": {
     "appliance": ["oven", "stove", "range", "microwave"],
-	"storage": ["box", "crate", "barrel"]
+	"storage": ["box", "crate", "barrel"],
+	"organic": [ "flower", "bush" ],
+	"plant": [ "organic" ]
   },
   "searchMappings": [
     {
@@ -109,6 +111,97 @@
 		{ "itemName": "minecraft:respawn_anchor" }
 	  ]
 	},
+	{
+      "searchKeys": [ "flower" ],
+	  "entries": [
+        { "itemName": "minecraft:cherry_sapling" },
+		{ "itemName": "minecraft:brown_mushroom" },
+		{ "itemName": "minecraft:crimson_fungus" },
+		{ "itemName": "minecraft:dandelion" },
+		{ "itemName": "minecraft:poppy" },
+		{ "itemName": "minecraft:blue_orchid" },
+		{ "itemName": "minecraft:allium" },
+		{ "itemName": "minecraft:red_tulip" },
+		{ "itemName": "minecraft:orange_tulip" },
+		{ "itemName": "minecraft:white_tulip" },
+		{ "itemName": "minecraft:pink_tulip" },
+		{ "itemName": "minecraft:oxeye_daisy" },
+		{ "itemName": "minecraft:cornflower" },
+		{ "itemName": "minecraft:torchflower" },
+		{ "itemName": "minecraft:cactus_flower" },
+		{ "itemName": "minecraft:firefly_bush" },
+		{ "itemName": "minecraft:crimson_roots" },
+		{ "itemName": "minecraft:sweet_berries" },
+		{ "itemName": "minecraft:dead_horn_coral_fan" },
+		{ "itemName": "minecraft:dead_bubble_coral_fan" },
+		{ "itemName": "minecraft:lilac" },
+		{ "itemName": "minecraft:rose_bush" },
+		{ "itemName": "minecraft:peony" },
+		{ "itemName": "minecraft:pitcher_plant" },
+		{ "itemName": "minecraft:weeping_vines" },
+		{ "itemName": "minecraft:small_dripleaf" },
+		{ "itemName": "minecraft:big_dripleaf" },
+		{ "itemName": "minecraft:sunflower" },
+		{ "itemName": "minecraft:chorus_flower" },
+		{ "itemName": "minecraft:pitcher_pod" },
+		{ "itemName": "minecraft:cherry_leaves" },
+		{ "itemName": "minecraft:pale_oak_leaves" },
+		{ "itemName": "minecraft:flowering_azalea" },
+		{ "itemName": "minecraft:flowering_azalea_leaves" }
+	  ]
+	},
+	{
+      "searchKeys": [ "bush" ],
+	  "entries": [
+        { "itemName": "minecraft:oak_leaves" },
+		{ "itemName": "minecraft:spruce_leaves" },
+		{ "itemName": "minecraft:birch_leaves" },
+		{ "itemName": "minecraft:jungle_leaves" },
+		{ "itemName": "minecraft:acacia_leaves" },
+		{ "itemName": "minecraft:dark_oak_leaves" },
+		{ "itemName": "minecraft:mangrove_leaves" },
+		{ "itemName": "minecraft:cherry_leaves" },
+		{ "itemName": "minecraft:pale_oak_leaves" },
+		{ "itemName": "minecraft:azalea" },
+		{ "itemName": "minecraft:flowering_azalea" },
+		{ "itemName": "minecraft:mangrove_propagule" },
+		{ "itemName": "minecraft:oak_sapling" },
+		{ "itemName": "minecraft:spruce_sapling" },
+		{ "itemName": "minecraft:birch_sapling" },
+		{ "itemName": "minecraft:jungle_sapling" },
+		{ "itemName": "minecraft:acacia_sapling" },
+		{ "itemName": "minecraft:dark_oak_sapling" },
+		{ "itemName": "minecraft:cherry_sapling" },
+		{ "itemName": "minecraft:pale_oak_sapling" },
+		{ "itemName": "minecraft:red_mushroom" },
+		{ "itemName": "minecraft:warped_fungus" },
+		{ "itemName": "minecraft:short_grass" },
+		{ "itemName": "minecraft:fern" },
+		{ "itemName": "minecraft:short_dry_grass" },
+		{ "itemName": "minecraft:bush" },
+		{ "itemName": "minecraft:dead_bush" },
+		{ "itemName": "minecraft:azure_bluet" },
+		{ "itemName": "minecraft:lily_of_the_valley" },
+		{ "itemName": "minecraft:closed_eyeblossom" },
+		{ "itemName": "minecraft:open_eyeblossom" },
+		{ "itemName": "minecraft:wither_rose" },
+		{ "itemName": "minecraft:bamboo" },
+		{ "itemName": "minecraft:sugar_cane" },
+		{ "itemName": "minecraft:cactus" },
+		{ "itemName": "minecraft:warped_roots" },
+		{ "itemName": "minecraft:nether_sprouts" },
+		{ "itemName": "minecraft:vines" },
+		{ "itemName": "minecraft:pale_hanging_moss" },
+		{ "itemName": "minecraft:tall_grass" },
+		{ "itemName": "minecraft:large_fern" },
+		{ "itemName": "minecraft:tall_dry_grass" },
+		{ "itemName": "minecraft:chorus_plant" },
+		{ "itemName": "minecraft:chorus_flower" },
+		{ "itemName": "minecraft:hanging_roots" },
+		{ "itemName": "minecraft:seagrass" },
+		{ "itemName": "minecraft:pointed_dripstone" }
+	  ]
+	}
   ],
   "itemGroups": [
     {
