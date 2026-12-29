@@ -19,17 +19,17 @@
 	  "entries": [
         { "itemName": "minecraft:dead_horn_coral" },
 		{ "itemName": "minecraft:dead_brain_coral" },
-		{ "itemName": "minecraft:dried_ghast", "blockstate": { "hydration": "0" } },
-		{ "itemName": "minecraft:dried_ghast", "blockstate": { "hydration": "1" } },
-		{ "itemName": "minecraft:dried_ghast", "blockstate": { "hydration": "2" } },
-		{ "itemName": "minecraft:dried_ghast", "blockstate": { "hydration": "3" } },
+		{ "itemName": "minecraft:dried_ghast", "blockState": { "hydration": "0" } },
+		{ "itemName": "minecraft:dried_ghast", "blockState": { "hydration": "1" } },
+		{ "itemName": "minecraft:dried_ghast", "blockState": { "hydration": "2" } },
+		{ "itemName": "minecraft:dried_ghast", "blockState": { "hydration": "3" } },
 		{ "itemName": "minecraft:basalt" },
 		{ "itemName": "minecraft:cauldron" },
 		{ "itemName": "minecraft:composter" },
-		{ "itemName": "minecraft:nether_wart", "blockstate": { "age": "0" } },
-		{ "itemName": "minecraft:nether_wart", "blockstate": { "age": "1" } },
-		{ "itemName": "minecraft:nether_wart", "blockstate": { "age": "2" } },
-		{ "itemName": "minecraft:nether_wart", "blockstate": { "age": "3" } }
+		{ "itemName": "minecraft:nether_wart", "blockState": { "age": "0" } },
+		{ "itemName": "minecraft:nether_wart", "blockState": { "age": "1" } },
+		{ "itemName": "minecraft:nether_wart", "blockState": { "age": "2" } },
+		{ "itemName": "minecraft:nether_wart", "blockState": { "age": "3" } }
 	  ]
 	}
   ],
@@ -690,9 +690,12 @@
       "icon": "command_block",
       "entries": [
         { "itemName": "minecraft:barrier" },
-        { "itemName": "minecraft:command_block" },
-        { "itemName": "minecraft:chain_command_block" },
-        { "itemName": "minecraft:repeating_command_block" },
+        { "itemName": "minecraft:command_block", "blockState": { "conditional": "false" } },
+		{ "itemName": "minecraft:command_block", "blockState": { "conditional": "true" }  },
+        { "itemName": "minecraft:chain_command_block", "blockState": { "conditional": "false" }  },
+		{ "itemName": "minecraft:chain_command_block", "blockState": { "conditional": "true" }  },
+        { "itemName": "minecraft:repeating_command_block", "blockState": { "conditional": "false" }  },
+		{ "itemName": "minecraft:repeating_command_block", "blockState": { "conditional": "true" }  },
         { "itemName": "minecraft:command_block_minecart" },
         { "itemName": "minecraft:structure_block" },
         { "itemName": "minecraft:structure_void" },
