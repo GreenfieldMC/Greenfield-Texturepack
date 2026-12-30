@@ -2612,10 +2612,13 @@
       "icon": "suspicious_gravel",
       "entries": [
         { "itemName": "minecraft:reinforced_deepslate" },
-        { "itemName": "minecraft:chiseled_tuff" },
-        { "itemName": "minecraft:chiseled_tuff_bricks" },
-        { "itemName": "minecraft:bee_nest" },
-	    { "itemName": "minecraft:suspicious_gravel" },
+		{ "itemName": "minecraft:suspicious_gravel", "blockState": { "dusted": "0" } },
+		{ "itemName": "minecraft:chiseled_tuff" },
+		{ "itemName": "minecraft:suspicious_gravel", "blockState": { "dusted": "1" } },
+		{ "itemName": "minecraft:chiseled_tuff_bricks" },
+		{ "itemName": "minecraft:suspicious_gravel", "blockState": { "dusted": "2" } },
+		{ "itemName": "minecraft:bee_nest", "blockState": { "honey_level": "0" } },
+		{ "itemName": "minecraft:suspicious_gravel", "blockState": { "dusted": "3" } },
 		{ "itemName": "minecraft:oak_door" },
 		{ "itemName": "minecraft:oak_trapdoor" },
 		{ "itemName": "minecraft:smooth_quartz_stairs" },
@@ -2629,7 +2632,9 @@
 		{ "itemName": "minecraft:light_gray_carpet" },
 		{ "itemName": "minecraft:gray_carpet" },
 		{ "itemName": "minecraft:black_carpet" },
-		{ "itemName": "minecraft:cocoa_beans" },
+		{ "itemName": "minecraft:cocoa_beans", "blockState": { "age": "0"} },
+		{ "itemName": "minecraft:cocoa_beans", "blockState": { "age": "1"} },
+		{ "itemName": "minecraft:cocoa_beans", "blockState": { "age": "2"} },
 		{ "itemName": "minecraft:ladder" },
 		{ "itemName": "minecraft:warped_button" },
 		{ "itemName": "minecraft:item_frame" },
@@ -2639,7 +2644,8 @@
         { "itemName": "minecraft:leaf_litter",
 			  "blockState": { "facing": "north", "segment_amount": "1" } },
         { "itemName": "minecraft:leaf_litter",
-			  "blockState": { "facing": "north", "segment_amount": "4" } }
+			  "blockState": { "facing": "north", "segment_amount": "4" } },
+	    { "itemName": "minecraft:tripwire_hook" }
 	  ]
     },
     { 
