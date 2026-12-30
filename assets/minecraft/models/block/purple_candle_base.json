@@ -15,7 +15,8 @@
 				"west": {"uv": [0, 0, 16, 1], "texture": "#0"},
 				"up": {"uv": [0, 0, 16, 1], "rotation": 90, "texture": "#0"},
 				"down": {"uv": [0, 0, 16, 1], "rotation": 90, "texture": "#0"}
-			}
+			},
+			"light_emission": 10
 		}
 	]
 }
