@@ -354,6 +354,13 @@
           "type": "model",
           "model": "item/orb_painting"
         }
+      },
+      {
+        "when": "dennis",
+        "model": {
+          "type": "model",
+          "model": "item/dennis_painting"
+        }
       }
     ],
     "fallback": {

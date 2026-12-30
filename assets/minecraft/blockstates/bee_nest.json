@@ -1,0 +1,94 @@
+{
+  "variants": {
+    "facing=east,honey_level=0": {
+      "model": "minecraft:block/bee_nest_empty",
+      "y": 90
+    },
+    "facing=east,honey_level=1": {
+      "model": "minecraft:block/bee_nest_level1",
+      "y": 90
+    },
+    "facing=east,honey_level=2": {
+      "model": "minecraft:block/bee_nest_level2",
+      "y": 90
+    },
+    "facing=east,honey_level=3": {
+      "model": "minecraft:block/bee_nest_level3",
+      "y": 90
+    },
+    "facing=east,honey_level=4": {
+      "model": "minecraft:block/bee_nest_level4",
+      "y": 90
+    },
+    "facing=east,honey_level=5": {
+      "model": "minecraft:block/bee_nest_level5",
+      "y": 90
+    },
+    "facing=north,honey_level=0": {
+      "model": "minecraft:block/bee_nest_empty"
+    },
+    "facing=north,honey_level=1": {
+      "model": "minecraft:block/bee_nest_level1"
+    },
+    "facing=north,honey_level=2": {
+      "model": "minecraft:block/bee_nest_level2"
+    },
+    "facing=north,honey_level=3": {
+      "model": "minecraft:block/bee_nest_level3"
+    },
+    "facing=north,honey_level=4": {
+      "model": "minecraft:block/bee_nest_level4"
+    },
+    "facing=north,honey_level=5": {
+      "model": "minecraft:block/bee_nest_level5"
+    },
+    "facing=south,honey_level=0": {
+      "model": "minecraft:block/bee_nest_empty",
+      "y": 180
+    },
+    "facing=south,honey_level=1": {
+      "model": "minecraft:block/bee_nest_level1",
+      "y": 180
+    },
+    "facing=south,honey_level=2": {
+      "model": "minecraft:block/bee_nest_level2",
+      "y": 180
+    },
+    "facing=south,honey_level=3": {
+      "model": "minecraft:block/bee_nest_level3",
+      "y": 180
+    },
+    "facing=south,honey_level=4": {
+      "model": "minecraft:block/bee_nest_level4",
+      "y": 180
+    },
+    "facing=south,honey_level=5": {
+      "model": "minecraft:block/bee_nest_level5",
+      "y": 180
+    },
+    "facing=west,honey_level=0": {
+      "model": "minecraft:block/bee_nest_empty",
+      "y": 270
+    },
+    "facing=west,honey_level=1": {
+      "model": "minecraft:block/bee_nest_level1",
+      "y": 270
+    },
+    "facing=west,honey_level=2": {
+      "model": "minecraft:block/bee_nest_level2",
+      "y": 270
+    },
+    "facing=west,honey_level=3": {
+      "model": "minecraft:block/bee_nest_level3",
+      "y": 270
+    },
+    "facing=west,honey_level=4": {
+      "model": "minecraft:block/bee_nest_level4",
+      "y": 270
+    },
+    "facing=west,honey_level=5": {
+      "model": "minecraft:block/bee_nest_level5",
+      "y": 270
+    }
+  }
+}

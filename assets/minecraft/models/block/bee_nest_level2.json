@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "minecraft:block/bee_nest_bottom_level2",
+    "front": "minecraft:block/bee_nest_front_level2",
+    "particle": "minecraft:block/bee_nest_side_level2",
+    "side": "minecraft:block/bee_nest_side_level2",
+    "top": "minecraft:block/bee_nest_top_level2"
+  }
+}

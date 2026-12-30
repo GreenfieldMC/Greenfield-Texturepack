@@ -1,0 +1,21 @@
+{   
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:block_state",
+		"block_state_property": "conditional",
+		"cases": [
+			{
+				"when": "false",
+				"model": { "type": "minecraft:model", "model": "minecraft:block/repeating_command_block" }
+			},
+			{
+				"when": "true",
+				"model": { "type": "minecraft:model", "model": "minecraft:block/repeating_command_block_conditional" }
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model", 
+			"model": "minecraft:block/repeating_command_block"
+		}
+	}
+}
