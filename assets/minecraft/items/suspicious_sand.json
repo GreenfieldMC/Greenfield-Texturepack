@@ -1,0 +1,29 @@
+{   
+	"model": {
+		"type": "minecraft:select",
+		"property": "minecraft:block_state",
+		"block_state_property": "dusted",
+		"cases": [
+			{
+				"when": "0",
+				"model": { "type": "minecraft:model", "model": "minecraft:block/suspicious_sand_0" }
+			},
+			{
+				"when": "1",
+				"model": { "type": "minecraft:model", "model": "minecraft:block/suspicious_sand_1" }
+			},
+			{
+				"when": "2",
+				"model": { "type": "minecraft:model", "model": "minecraft:block/suspicious_sand_2" }
+			},
+			{
+				"when": "3",
+				"model": { "type": "minecraft:model", "model": "minecraft:block/suspicious_sand_3" }
+			}
+		],
+		"fallback": {
+			"type": "minecraft:model", 
+			"model": "minecraft:block/suspicious_sand_0"
+		}
+	}
+}
